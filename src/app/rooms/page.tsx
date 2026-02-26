@@ -1,4 +1,8 @@
 import { RoomCard } from "@/components/rooms/RoomCard";
+import image1 from "../../../public/image1.jpeg";
+import image2 from "../../../public/image2.jpeg";
+import image3 from "../../../public/image3.jpeg";
+import image4 from "../../../public/image4.jpeg";
 
 const rooms = [
     {
@@ -7,7 +11,7 @@ const rooms = [
         description: "Experience serene comfort in our ground floor 2BHK featuring a private garden view, spacious living area, and immediate access to the outdoors.",
         features: ["2 Bedrooms (King + Queen)", "2 Bathrooms", "Living Room", "Kitchenette", "Balcony", "Private Garden Access"],
         amenities: ["AC", "Smart TV", "Washing Machine", "Fridge", "High-speed WiFi", "Power Backup"],
-        images: ["/image1.jpeg", "/image3.jpeg", "/image4.jpeg"],
+        images: [image1.src, image3.src, image4.src],
         price: 3500,
         weeklyDiscount: 15,
     },
@@ -17,7 +21,7 @@ const rooms = [
         description: "Elevate your stay with our top-floor luxury 2BHK. Enjoy exclusive access to the sunset terrace with panoramic views of the Bhimtal valley.",
         features: ["2 Bedrooms (King + King)", "2 Bathrooms", "Living Room", "Full Kitchen", "Mountain View Terrace", "Independent Entrance"],
         amenities: ["AC", "Smart TV", "Washing Machine", "Fridge", "High-speed WiFi", "BBQ Grill"],
-        images: ["/image2.jpeg", "/image4.jpeg", "/image3.jpeg"],
+        images: [image2.src, image4.src, image3.src],
         price: 4500,
         weeklyDiscount: 20,
     }

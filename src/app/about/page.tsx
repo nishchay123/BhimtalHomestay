@@ -1,4 +1,5 @@
 import { PlayCircle } from "lucide-react";
+import image3 from "../../../public/image3.jpeg";
 
 export default function AboutPage() {
     return (
@@ -13,7 +14,7 @@ export default function AboutPage() {
             <div className="grid md:grid-cols-2 gap-12 items-center mb-24">
                 <div className="relative aspect-video bg-muted rounded-xl overflow-hidden flex items-center justify-center group cursor-pointer border shadow-lg">
                     <img
-                        src="/image3.jpeg"
+                        src={image3.src}
                         alt="Virtual Tour Placeholder"
                         className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700"
                     />

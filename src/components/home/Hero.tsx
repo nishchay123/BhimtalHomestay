@@ -4,6 +4,8 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronRight, ChevronLeft } from "lucide-react";
 import { CheckAvailabilityModal } from "./CheckAvailabilityModal";
+import image1 from "../../../public/image1.jpeg";
+import image2 from "../../../public/image2.jpeg";
 
 const slides = [
     {
@@ -11,7 +13,7 @@ const slides = [
         floor: "Floor 1",
         title: "The Garden Suite",
         subtitle: "2BHK with Balcony View",
-        image: "/image1.jpeg",
+        image: image1.src,
         color: "bg-earthyGreen/80",
     },
     {
@@ -19,7 +21,7 @@ const slides = [
         floor: "Floor 2",
         title: "The Mountain Penthouse",
         subtitle: "2BHK with Terrace Sunset",
-        image: "/image2.jpeg",
+        image: image2.src,
         color: "bg-saffron/80",
     }
 ];
