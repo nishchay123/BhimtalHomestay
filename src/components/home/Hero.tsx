@@ -11,7 +11,7 @@ const slides = [
         floor: "Floor 1",
         title: "The Garden Suite",
         subtitle: "2BHK with Balcony View",
-        image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+        image: "/image1.jpeg",
         color: "bg-earthyGreen/80",
     },
     {
@@ -19,7 +19,7 @@ const slides = [
         floor: "Floor 2",
         title: "The Mountain Penthouse",
         subtitle: "2BHK with Terrace Sunset",
-        image: "https://images.unsplash.com/photo-1499916078039-956f40eb42af?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+        image: "/image2.jpeg",
         color: "bg-saffron/80",
     }
 ];

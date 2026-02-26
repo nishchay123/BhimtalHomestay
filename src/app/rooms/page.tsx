@@ -7,7 +7,7 @@ const rooms = [
         description: "Experience serene comfort in our ground floor 2BHK featuring a private garden view, spacious living area, and immediate access to the outdoors.",
         features: ["2 Bedrooms (King + Queen)", "2 Bathrooms", "Living Room", "Kitchenette", "Balcony", "Private Garden Access"],
         amenities: ["AC", "Smart TV", "Washing Machine", "Fridge", "High-speed WiFi", "Power Backup"],
-        images: ["https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80", "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2075&q=80"],
+        images: ["/image1.jpeg", "/image3.jpeg", "/image4.jpeg"],
         price: 3500,
         weeklyDiscount: 15,
     },
@@ -17,7 +17,7 @@ const rooms = [
         description: "Elevate your stay with our top-floor luxury 2BHK. Enjoy exclusive access to the sunset terrace with panoramic views of the Bhimtal valley.",
         features: ["2 Bedrooms (King + King)", "2 Bathrooms", "Living Room", "Full Kitchen", "Mountain View Terrace", "Independent Entrance"],
         amenities: ["AC", "Smart TV", "Washing Machine", "Fridge", "High-speed WiFi", "BBQ Grill"],
-        images: ["https://images.unsplash.com/photo-1499916078039-956f40eb42af?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80", "https://images.unsplash.com/photo-1502672260266-1c1c24226133?ixlib=rb-4.0.3&auto=format&fit=crop&w=1980&q=80"],
+        images: ["/image2.jpeg", "/image4.jpeg", "/image3.jpeg"],
         price: 4500,
         weeklyDiscount: 20,
     }

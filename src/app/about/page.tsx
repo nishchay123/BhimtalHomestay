@@ -13,7 +13,7 @@ export default function AboutPage() {
             <div className="grid md:grid-cols-2 gap-12 items-center mb-24">
                 <div className="relative aspect-video bg-muted rounded-xl overflow-hidden flex items-center justify-center group cursor-pointer border shadow-lg">
                     <img
-                        src="https://images.unsplash.com/photo-1542284905-188820c5717b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+                        src="/image3.jpeg"
                         alt="Virtual Tour Placeholder"
                         className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700"
                     />
